@@ -74,18 +74,6 @@ See `config.toml` for available options.
 
 XFormAPI is one of the base plugins in the haedarXD suite. Other plugins consume its service instead of re-implementing UI logic.
 
-| Plugin | Role |
-|--------|------|
-| **[VeloRS](https://github.com/EXBYPIXEL/VeloRS)** | Core server software (Rust) |
-| **[XEconomyAPI](https://github.com/ThehaedarXD/XEconomyAPI)** | Economy service — money, transactions |
-| **XFormAPI** (this repo) | Form &amp; UI service |
-| XShopAPI | Shop system |
-| XBankAPI | Banking |
-| XSellAPI | Selling system |
-| XRankAPI | Ranks |
-| XWarpAPI | Warps |
-| XLoginAPI | Login |
-
 ## Support
 
 - 🐛 **Issues:** https://github.com/ThehaedarXD/XFormAPI/issues
